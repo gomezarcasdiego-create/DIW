@@ -1,0 +1,193 @@
+/* ESTILOS GENERALES */
+
+body {
+    margin: 0;
+    background-color: #f2f6f8;
+    color: #103d5b;
+    font-family: Arial, sans-serif;
+}
+
+.page-shell {
+    max-width: 1700px;
+    margin: auto;
+}
+
+
+
+
+/* PIE DE PÁGINA */
+
+.site-footer {
+    min-height: 65px;
+    background-color: #0b3049;
+    color: white;
+}
+
+.site-footer strong {
+    display: block;
+    font-size: 16px;
+}
+
+.site-footer small {
+    display: block;
+    color: #c6d7e1;
+    font-size: 11px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    color: #d0dfe7;
+    font-size: 12px;
+}
+
+.page-note {
+    font-size: 12px;
+}
+
+
+
+
+
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 767px) {
+
+    .page-title {
+        font-size: 27px;
+    }
+
+    .page-subtitle {
+        font-size: 13px;
+    }
+
+    .palette {
+        display: none !important;
+    }
+
+    .address-bar {
+        width: 65%;
+        font-size: 11px;
+    }
+
+    .browser-spacer {
+        width: 0;
+    }
+
+    .site-nav {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .brand-name {
+        font-size: 21px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .account-btn {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+
+    .hero-section {
+        height: 340px;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-tag {
+        display: none;
+    }
+
+    .search-panel {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .search-field {
+        padding: 9px 10px;
+        border-right: 0;
+        border-bottom: 1px solid #d5e2e9;
+    }
+
+    .field-value {
+        font-size: 15px;
+    }
+
+    .search-action {
+        padding: 12px 8px 4px;
+    }
+
+    .benefit-item {
+        gap: 8px;
+    }
+
+    .benefit-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+    .benefit-item h3 {
+        font-size: 12px;
+    }
+
+    .benefit-item p {
+        font-size: 11px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .destination-card img {
+        height: 190px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+}
+
+
+
+.tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.tab {
+    flex: 1;                         /* los tres botones del mismo ancho */
+    padding: 11px 16px;
+    border: 1px solid #d5e2e9;
+    border-radius: 8px;
+    background-color: #eef3f6;
+    color: #103d5b;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tab:hover {
+    background-color: #e1eaef;
+}
+
+.tab.active {
+    background-color: #0796a5;
+    border-color: #0796a5;
+    color: white;
+}
