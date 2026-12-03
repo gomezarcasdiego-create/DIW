@@ -1,43 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Decroly Travel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 
 <body>
 
+    <div class="container-fluid page-shell py-4">
 
-    <!-- PIE DE PÁGINA -->
-    <footer class="site-footer d-flex flex-wrap justify-content-between align-items-center gap-3 px-4 px-lg-5">
+        <!-- BARRA DEL NAVEGADOR -->
+        <div class="browser-bar d-flex align-items-center justify-content-between px-4">
 
-        <div>
+            <div class="browser-dots">
+                <i></i>
+                <i></i>
+                <i></i>
+            </div>
 
-            <strong>Decroly Travel</strong>
+            <div class="address-bar">
+                https://www.decrolytravel.es
+            </div>
 
-            <small>
-                Tu próxima aventura empieza aquí
-            </small>
-
-        </div>
-
-        <div class="footer-links">
-
-            <span>Aviso legal</span>
-            <span>Privacidad</span>
-            <span>Contacto</span>
-            <span>Redes sociales</span>
+            <div class="browser-spacer"></div>
 
         </div>
 
-    </footer>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="navbar site-nav px-4 px-lg-5">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+
+                <span class="brand-symbol"></span>
+
+                <span class="brand-name">
+                    Decroly <b>Travel</b>
+                </span>
+
+            </a>
+
+            <div class="ms-auto d-flex flex-wrap align-items-center gap-3 gap-lg-5">
+
+                <a class="nav-link">Inicio</a>
+                <a class="nav-link" href="#">Sobre nosotros</a>
+                <a class="nav-link active" href="#">Reservas</a>
+                <a class="nav-link" href="#">Contacto</a>
+
+                <span class="btn account-btn">Mi cuenta</span>
+
+            </div>
+
+        </nav>
+
+
+        <!-- IMAGEN PRINCIPAL -->
+        <section class="hero-section">
+
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85"
+                alt="Costa tropical" class="hero-image">
+
+            <div class="hero-shade"></div>
+
+            <div class="container-fluid hero-content px-4 px-lg-5">
+
+                <div class="col-lg-7">
+
+                    <p class="hero-kicker">
+                        DESCUBRE EL MUNDO
+                    </p>
+
+                    <h2>
+                        Reserva tu proxima aventura
+                    </h2>
+
+                    <p class="hero-description">
+                        Paquetes, escapadas y actividades
+                    </p>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="site-footer d-flex flex-wrap justify-content-between align-items-center gap-3 px-4 px-lg-5">
+
+            <div>
+
+                <strong>Decroly Travel</strong>
+
+                <small>
+                    Tu próxima aventura empieza aquí
+                </small>
+
+            </div>
+
+            <div class="footer-links">
+
+                <span>Aviso legal</span>
+                <span>Privacidad</span>
+                <span>Contacto</span>
+                <span>Redes sociales</span>
+
+            </div>
+
+        </footer>
+
+    </div>
 
     <p class="page-note mt-3 mb-0">
-        04/05 · DISEÑO DE INTERFACES WEB · ESTRUCTURA ORIENTATIVA (NO FUNCIONAL)
+        03/05 · DISEÑO DE INTERFACES WEB · ESTRUCTURA ORIENTATIVA (NO FUNCIONAL)
     </p>
+
+    </main>
+
+    </div>
+
+
+
 </body>
 
 </html>
