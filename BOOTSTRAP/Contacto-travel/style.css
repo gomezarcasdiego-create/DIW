@@ -13,6 +13,52 @@ body {
 }
 
 
+/* CABECERA */
+
+.wireframe-label {
+    background-color: #0796a5;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.page-title {
+    color: #103d5b;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.page-subtitle,
+.page-note {
+    color: #6c879c;
+}
+
+.palette span {
+    width: 23px;
+    height: 23px;
+    display: block;
+    border-radius: 7px;
+}
+
+.palette span:nth-child(1) {
+    background-color: #103d5b;
+}
+
+.palette span:nth-child(2) {
+    background-color: #0796a5;
+}
+
+.palette span:nth-child(3) {
+    background-color: #ff7954;
+}
+
+.palette span:nth-child(4) {
+    background-color: #f3e7d4;
+}
+
+
 /* NAVEGADOR */
 
 .browser-frame {
@@ -506,162 +552,81 @@ body {
 }
 
 
+/* CONTACTO */
 
-.tabs {
-    display: flex;
-    gap: 8px;
-}
-
-.tab {
-    flex: 1;                         /* los tres botones del mismo ancho */
-    padding: 11px 16px;
-    border: 1px solid #d5e2e9;
-    border-radius: 8px;
-    background-color: #eef3f6;
-    color: #103d5b;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.tab:hover {
-    background-color: #e1eaef;
-}
-
-.tab.active {
-    background-color: #0796a5;
-    border-color: #0796a5;
-    color: white;
-}
-
-/* Paneles de contenido */
-.tab-panel {
-    display: none;
-    margin-top: 24px;
-}
-
-.tab-panel.active {
-    display: block;
-}
-
-
-
-
-/* FORMULARIO Y RESUMEN */
-
-.booking-section {
-    padding-top: 3px;
-    padding-bottom: 28px;
-}
-
-.booking-form,
-.summary-card {
-    height: 100%;
-    padding: 22px;
+.contact-hero {
+    height: 300px;
     border-radius: 12px;
 }
 
-.booking-form {
+.contact-hero h2 {
+    font-size: 34px;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.contact-box,
+.form-box {
     border: 1px solid #d5e2e9;
+    border-radius: 12px;
     background-color: white;
 }
 
-.summary-card {
-    border: 1px solid #bfe3e8;
-    background-color: #e6f4f7;
+.contact-box {
+    padding: 17px 22px;
 }
 
-.form-subtitle {
-    margin-bottom: 18px;
-    color: #6c879c;
-    font-size: 13px;
-}
-
-.booking-form .form-label {
-    margin-bottom: 4px;
-    color: #6c879c;
-    font-size: 13px;
-}
-
-.booking-form .form-control,
-.booking-form .form-select {
-    padding: 11px 14px;
-    border: 1px solid #d5e2e9;
-    border-radius: 8px;
-    color: #193b55;
-    font-size: 14px;
-}
-
-.booking-form .form-control:focus,
-.booking-form .form-select:focus {
-    border-color: #0796a5;
-    box-shadow: 0 0 0 3px rgba(7, 150, 165, 0.15);
-}
-
-.confirm-btn {
-    padding: 12px;
-    border: 0;
-    border-radius: 8px;
-    background-color: #ff7954;
-    color: white;
-    font-size: 15px;
+.contact-box h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
     font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
-.confirm-btn:hover {
-    background-color: #f2663f;
+.contact-box p {
+    margin: 0 0 4px;
+    font-size: 15px;
 }
 
-/* Mensaje de éxito / error */
-.form-message {
-    display: none;
+.map-box {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #d5e2e9;
+    border-radius: 12px;
+    background-color: #eef3f6;
+    color: #103d5b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.form-box {
+    padding: 28px 32px;
+}
+
+.form-box h2 {
+    margin: 0 0 4px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.form-box .form-label {
+    color: #6c879c;
+    font-size: 13px;
+}
+
+.form-box .reserve-btn {
+    padding: 14px;
+    font-size: 17px;
+}
+
+.form-note {
     margin-top: 16px;
     padding: 10px 14px;
     border-radius: 8px;
+    background-color: #e6f4f7;
+    color: #0796a5;
     font-size: 13px;
     font-weight: bold;
-}
-
-.form-message.success {
-    display: block;
-    background-color: #e3f6ec;
-    color: #1d7a4a;
-}
-
-.form-message.error {
-    display: block;
-    background-color: #fde8e8;
-    color: #b42318;
-}
-
-/* Resumen */
-.summary-list {
-    margin: 0 0 16px;
-    padding: 0;
-    list-style: none;
-}
-
-.summary-list li {
-    margin-bottom: 10px;
-    color: #193b55;
-    font-size: 14px;
-}
-
-.summary-list li:before {
-    content: "✓";
-    margin-right: 10px;
-    font-weight: bold;
-}
-
-.summary-note {
-    margin: 0;
-    padding: 6px 10px;
-    border-radius: 6px;
-    background-color: #e3f6ec;
-    color: #1d7a4a;
-    font-size: 12px;
 }
